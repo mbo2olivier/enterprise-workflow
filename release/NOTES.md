@@ -1,4 +1,4 @@
-# Enterprise Workflow 1.0.0-rc.1
+# Enterprise Workflow 1.0.0
 
 First public release candidate for the .NET 10 workflow framework: durable
 execution, typed business state, fluent SDK, authorization, audit, media and TAT

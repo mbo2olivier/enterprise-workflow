@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Download the archive for your target from [release 1.0.0-rc.1](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1). Available RIDs are `linux-x64`, `win-x64` and `osx-arm64`, each as framework-dependent or self-contained. Verify the archive against the release's `SHA256SUMS` before extraction.
+Download the archive for your target from [release 1.0.0](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1). Available RIDs are `linux-x64`, `win-x64` and `osx-arm64`, each as framework-dependent or self-contained. Verify the archive against the release's `SHA256SUMS` before extraction.
 
 A framework-dependent archive needs ASP.NET Core 10. A self-contained archive includes its runtime and must be replaced when runtime security updates are needed. Native OS prerequisites still apply. No trimming or Native AOT is claimed.
 

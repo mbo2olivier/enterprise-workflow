@@ -16,7 +16,7 @@ public static class ExampleWorkflowServices
     public static void ConfigureModules(WorkflowModuleLoadOptions options)
     {
         options.RuntimeId = "Example.Workflow";
-        options.RuntimeVersion = "1.0.0-rc.1";
+        options.RuntimeVersion = "1.0.0";
         options.RequireRuntimeDeclaration = true;
         options.SharedAssemblies.Add(typeof(IApprovalPolicy).Assembly);
     }

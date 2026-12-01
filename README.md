@@ -2,7 +2,7 @@
 
 Build durable business workflows in C# and .NET 10. Enterprise Workflow combines a fluent SDK, typed business state, human approvals, service handlers and persistent execution with a modular web host or embedded application hosting.
 
-**Public release:** [1.0.0-rc.1](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1) · **License:** [Apache-2.0](LICENSE)
+**Public release:** [1.0.0](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1) · **License:** [Apache-2.0](LICENSE)
 
 ## Documentation
 
@@ -21,8 +21,8 @@ Install the .NET 10 SDK, then the published CLI and templates:
 Start the precompiled Windows Kernel with an empty module catalogue. In a separate developer project, use the SDK templates and CLI to build a business module:
 
 ```powershell
-dotnet tool install --global EnterpriseWorkflow.Cli --version 1.0.0-rc.1
-dotnet new install EnterpriseWorkflow.Templates@1.0.0-rc.1 --nuget-source https://api.nuget.org/v3/index.json
+dotnet tool install --global EnterpriseWorkflow.Cli --version 1.0.0
+dotnet new install EnterpriseWorkflow.Templates@1.0.0 --nuget-source https://api.nuget.org/v3/index.json
 dotnet new ew-module --name Acme.Leave --module-id acme.leave
 Set-Location Acme.Leave
 ew validate .

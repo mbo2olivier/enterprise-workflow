@@ -44,7 +44,7 @@ python3 scripts/qualify-l12.py generate "$EW_ORG_ROOT"
 "$EW_ORG_ROOT/tools/few-example" distribution
 ```
 
-**Expected:** the last command prints `Example.Workflow 1.0.0-rc.1`. `Generated/` contains a module derived from `ExampleWorkflowModule`, an exact SDK package reference and `ew.dev.json`. Keep `EW_ORG_ROOT` in this terminal for the next chapters. On Windows the installed tool has an `.exe` suffix.
+**Expected:** the last command prints `Example.Workflow 1.0.0`. `Generated/` contains a module derived from `ExampleWorkflowModule`, an exact SDK package reference and `ew.dev.json`. Keep `EW_ORG_ROOT` in this terminal for the next chapters. On Windows the installed tool has an `.exe` suffix.
 
 The `generate` helper deliberately checks that generation fails before setup, then runs setup and new. When using your own published tool, the developer sequence is:
 

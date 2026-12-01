@@ -30,7 +30,7 @@ Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédur
    python3 scripts/qualify-l12.py packages "$EW_L12_ROOT"
    ```
 
-2. Attendu : `feed/` contient les packages framework et `Example.Workflow.*` version 1.0.0-rc.1 ; `tools/few-example` existe (`.exe` sous Windows) ; `distribution` affiche `Example.Workflow 1.0.0-rc.1`.
+2. Attendu : `feed/` contient les packages framework et `Example.Workflow.*` version 1.0.0 ; `tools/few-example` existe (`.exe` sous Windows) ; `distribution` affiche `Example.Workflow 1.0.0`.
 3. Le script utilise un cache NuGet neuf pour ne pas confondre les packages construits avec les anciennes releases de même numéro. `NuGet.Config` ne contient que le feed local et NuGet.org, sans credentials.
 4. Comparer `distribution.json` à `samples/OrganizationWorkflow/distribution.json`. Le feed privé réel et ses accès restent à qualifier dans le projet organisationnel.
 
@@ -44,7 +44,7 @@ Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédur
 
 2. Le script vérifie d’abord que `new` échoue sans préparation avec une instruction `setup`, puis exécute `setup`, `new` et la restauration du projet.
 3. Vérifier `Generated/WorkflowSampleModule.cs` ou le fichier renommé par le moteur : le module dérive de `ExampleWorkflowModule` et `CloseHandler` reçoit `IApprovalPolicy` par constructeur. Aucune liste de services requis dans un manifeste n’est demandée.
-4. Vérifier le `.csproj` généré : référence SDK organisationnel exacte `[1.0.0-rc.1]`, et `packages.lock.json` créé après restauration.
+4. Vérifier le `.csproj` généré : référence SDK organisationnel exacte `[1.0.0]`, et `packages.lock.json` créé après restauration.
 5. Les templates de cette qualification utilisent `Templates__Root` dans le répertoire jetable. Un deuxième workspace n’hérite pas des templates du premier. Les réglages NuGet globaux existants ne sont pas réécrits.
 
 ## 4. Qualifier dev et les services partagés
@@ -75,7 +75,7 @@ Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédur
    python3 scripts/qualify-l12.py artifact "$EW_L12_ROOT"
    ```
 
-2. Attendu : `validate`, `inspect`, `pack`, `verify` réussissent. Le manifeste annonce `Example.Workflow` et `[1.0.0-rc.1,2.0.0)`. `artifact-path.txt` identifie le répertoire exact à conserver ; aucun `.env` ou fichier de base ne s’y trouve.
+2. Attendu : `validate`, `inspect`, `pack`, `verify` réussissent. Le manifeste annonce `Example.Workflow` et `[1.0.0,2.0.0)`. `artifact-path.txt` identifie le répertoire exact à conserver ; aucun `.env` ou fichier de base ne s’y trouve.
 3. Tester le refus par le runtime standard :
 
    ```sh
@@ -138,7 +138,7 @@ Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédur
 
 ### Reprise après NU5104
 
-La distribution fictive est une préversion `1.0.0-rc.1`, car elle dépend du framework préversion. Après récupération du correctif, recommencer la phase `packages` avec un **nouveau workspace** : le feed partiellement construit est volontairement conservé et le script refuse de l’écraser. Ne pas désactiver NU5104 ni réutiliser les anciens templates stables.
+La distribution fictive est une préversion `1.0.0`, car elle dépend du framework préversion. Après récupération du correctif, recommencer la phase `packages` avec un **nouveau workspace** : le feed partiellement construit est volontairement conservé et le script refuse de l’écraser. Ne pas désactiver NU5104 ni réutiliser les anciens templates stables.
 
 ### Reprise après package CLI absent
 
@@ -160,7 +160,7 @@ Depuis la racine du dépôt, en conservant le workspace actuel :
 ```sh
 dotnet pack samples/OrganizationWorkflow/Cli/Example.Workflow.Cli.csproj -c Release -o "$EW_L12_ROOT/feed" -m:1 -p:UseSharedCompilation=false
 dotnet tool uninstall Example.Workflow.Cli --tool-path "$EW_L12_ROOT/tools"
-NUGET_PACKAGES="$(mktemp -d -t ew-l12-tool-refresh.XXXXXX)" dotnet tool install Example.Workflow.Cli --version 1.0.0-rc.1 --tool-path "$EW_L12_ROOT/tools" --configfile "$EW_L12_ROOT/NuGet.Config" --no-cache
+NUGET_PACKAGES="$(mktemp -d -t ew-l12-tool-refresh.XXXXXX)" dotnet tool install Example.Workflow.Cli --version 1.0.0 --tool-path "$EW_L12_ROOT/tools" --configfile "$EW_L12_ROOT/NuGet.Config" --no-cache
 python3 scripts/qualify-l12.py generate "$EW_L12_ROOT"
 ```
 

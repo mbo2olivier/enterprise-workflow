@@ -1,6 +1,6 @@
 # Example.Workflow — distribution fictive L12
 
-Exemple public, sans dépendance bancaire ni secret. Version de distribution : **1.0.0-rc.1** ; framework source **1.0.0-rc.1**. Les packages locaux sont à construire depuis cette révision ; les nouveautés L12 ne sont pas supposées publiées.
+Exemple public, sans dépendance bancaire ni secret. Version de distribution : **1.0.0** ; framework source **1.0.0**. Les packages locaux sont à construire depuis cette révision ; les nouveautés L12 ne sont pas supposées publiées.
 
 - `Contracts` : interface `IApprovalPolicy` consommée par le module.
 - `Sdk` : classe de base annonçant la compatibilité du runtime complet.

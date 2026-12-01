@@ -75,96 +75,96 @@
       "enterpriseworkflow.cli.core": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Extensions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Persistence.Sqlite": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Presentation": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Security.Persistence.Sqlite": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Web": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Extensions": "[1.0.0, )",
+          "EnterpriseWorkflow.Persistence.Sqlite": "[1.0.0, )",
+          "EnterpriseWorkflow.Presentation": "[1.0.0, )",
+          "EnterpriseWorkflow.Security.Persistence.Sqlite": "[1.0.0, )",
+          "EnterpriseWorkflow.Web": "[1.0.0, )",
           "NuGet.Versioning": "[6.14.0, )"
         }
       },
       "enterpriseworkflow.core": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Abstractions": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Abstractions": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.extensions": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Extensions.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Runtime": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Extensions.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Runtime": "[1.0.0, )",
           "NuGet.Versioning": "[6.14.0, )"
         }
       },
       "enterpriseworkflow.extensions.abstractions": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Runtime": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Sdk": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Runtime": "[1.0.0, )",
+          "EnterpriseWorkflow.Sdk": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.persistence.abstractions": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Core": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Core": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.persistence.sqlite": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0, )",
           "Microsoft.EntityFrameworkCore.Sqlite": "[10.0.12, )"
         }
       },
       "enterpriseworkflow.presentation": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Extensions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Runtime": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Extensions": "[1.0.0, )",
+          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Runtime": "[1.0.0, )",
+          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.presentation.abstractions": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Core": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Core": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.runtime": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Core": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Runtime.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Core": "[1.0.0, )",
+          "EnterpriseWorkflow.Runtime.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.runtime.abstractions": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Core": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Core": "[1.0.0, )",
+          "EnterpriseWorkflow.Persistence.Abstractions": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.sdk": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Core": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Runtime": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Core": "[1.0.0, )",
+          "EnterpriseWorkflow.Presentation.Abstractions": "[1.0.0, )",
+          "EnterpriseWorkflow.Runtime": "[1.0.0, )"
         }
       },
       "enterpriseworkflow.security": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0, )",
           "System.DirectoryServices.Protocols": "[10.0.11, )"
         }
       },
@@ -174,7 +174,7 @@
       "enterpriseworkflow.security.persistence": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Security.Abstractions": "[1.0.0, )",
           "Microsoft.EntityFrameworkCore": "[10.0.12, )",
           "Microsoft.EntityFrameworkCore.Relational": "[10.0.12, )"
         }
@@ -182,15 +182,15 @@
       "enterpriseworkflow.security.persistence.sqlite": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Security.Persistence": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Security.Persistence": "[1.0.0, )",
           "Microsoft.EntityFrameworkCore.Sqlite": "[10.0.12, )"
         }
       },
       "enterpriseworkflow.web": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Presentation": "[1.0.0-rc.1, )",
-          "EnterpriseWorkflow.Security": "[1.0.0-rc.1, )"
+          "EnterpriseWorkflow.Presentation": "[1.0.0, )",
+          "EnterpriseWorkflow.Security": "[1.0.0, )"
         }
       },
       "example.workflow.contracts": {
@@ -199,7 +199,7 @@
       "example.workflow.hosting": {
         "type": "Project",
         "dependencies": {
-          "EnterpriseWorkflow.Extensions": "[1.0.0-rc.1, )",
+          "EnterpriseWorkflow.Extensions": "[1.0.0, )",
           "Example.Workflow.Contracts": "[1.0.0, )"
         }
       },

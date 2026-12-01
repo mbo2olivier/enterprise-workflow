@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-LeaveRequest is the running example throughout this wiki. Its business module release is **1.8.0**, process revision **9**, state schema **4**, using framework **1.0.0-rc.1**. Business labels in the shipped sample are French; the steps below name the corresponding roles and actions in English.
+LeaveRequest is the running example throughout this wiki. Its business module release is **1.8.0**, process revision **9**, state schema **4**, using framework **1.0.0**. Business labels in the shipped sample are French; the steps below name the corresponding roles and actions in English.
 
 ## 1. Start the empty Windows runtime
 
@@ -27,7 +27,7 @@ ew inspect .
 ew dev . --environment tutorial --url http://localhost:5101
 ```
 
-The destination project must not already exist. Open `LeaveRequestModule.cs` to review or adapt the typed state, forms, manager assignment, approval rules and closing service. The project references framework **1.0.0-rc.1** packages through NuGet. Use the bank's approved package feed configuration where required.
+The destination project must not already exist. Open `LeaveRequestModule.cs` to review or adapt the typed state, forms, manager assignment, approval rules and closing service. The project references framework **1.0.0** packages through NuGet. Use the bank's approved package feed configuration where required.
 
 For a new module from scratch, `dotnet new ew-module --name Acme.Leave --module-id acme.leave` generates the simpler two-actor starter described in [your first workflow](../../getting-started/first-workflow/). It does not generate this full manager-and-HR sample automatically.
 
@@ -112,4 +112,4 @@ The requester confirmation action uses `SelectAssigneeFor("validation-manager")`
 
 ## Updating from the previous sample
 
-Module **1.8.0**, revision **9**, changes the approval order; the state schema remains **4** because its DTO is unchanged. Retain module **1.7.0** for existing instances: their immutable definition still runs HR before manager. This update does not silently reorder running requests. The framework packages remain **1.0.0-rc.1**.
+Module **1.8.0**, revision **9**, changes the approval order; the state schema remains **4** because its DTO is unchanged. Retain module **1.7.0** for existing instances: their immutable definition still runs HR before manager. This update does not silently reorder running requests. The framework packages remain **1.0.0**.

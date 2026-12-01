@@ -9,6 +9,6 @@
   <ItemGroup><EmbeddedResource Include="Localization/*.json" /></ItemGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="Example.Workflow.Sdk" Version="[1.0.0-rc.1]" />
+    <PackageReference Include="Example.Workflow.Sdk" Version="[1.0.0]" />
   </ItemGroup>
 </Project>

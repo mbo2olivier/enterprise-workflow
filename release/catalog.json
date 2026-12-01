@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-rc.1",
-  "status": "candidate",
+  "version": "1.0.0",
+  "status": "stable",
   "authors": "mukadi.sheba",
   "licenseExpression": "Apache-2.0",
   "repositoryUrl": "https://github.com/mbo2olivier/enterprise-workflow",

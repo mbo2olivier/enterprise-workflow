@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-`EnterpriseWorkflow.Cli` installs the `ew` command. All commands below target public version `1.0.0-rc.1`.
+`EnterpriseWorkflow.Cli` installs the `ew` command. All commands below target public version `1.0.0`.
 
 | Command | Input | Result |
 | --- | --- | --- |

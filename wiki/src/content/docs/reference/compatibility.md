@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-The public release is **1.0.0-rc.1**, a prerelease. The .NET SDK used for build/qualification is **10.0.401**. See [release notes and artifacts](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1).
+The public release is **1.0.0**, a prerelease. The .NET SDK used for build/qualification is **10.0.401**. See [release notes and artifacts](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1).
 
 | Archive RID | Release target | Variants |
 | --- | --- | --- |

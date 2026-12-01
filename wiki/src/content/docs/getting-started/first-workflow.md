@@ -46,7 +46,7 @@ ew dev . --environment tutorial --url http://localhost:5101
 
 Open the generated C# module to review its typed state, form, approval and closing service. Adjust business labels or rules before packaging. This starter is a simple requester-to-reviewer approval; the complete three-actor example is [LeaveRequest](../../examples/leave-request/).
 
-The artifact uses the **business module release `1.0.0`**, independently of framework version `1.0.0-rc.1`. `pack` does not overwrite an existing artifact. Use a fresh output directory when repeating an unchanged build, or deliberately increment release/revision identifiers for a changed module.
+The artifact uses the **business module release `1.0.0`**, independently of framework version `1.0.0`. `pack` does not overwrite an existing artifact. Use a fresh output directory when repeating an unchanged build, or deliberately increment release/revision identifiers for a changed module.
 
 ## 3. Design and test with `ew dev`
 

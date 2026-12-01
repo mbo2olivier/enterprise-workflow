@@ -25,7 +25,7 @@ sidebar:
 ## Project resources
 
 - [Source repository](https://github.com/mbo2olivier/enterprise-workflow)
-- [Release 1.0.0-rc.1](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1)
+- [Release 1.0.0](https://github.com/mbo2olivier/enterprise-workflow/releases/tag/v1.0.0-rc.1)
 - [NuGet package catalogue](../packages/)
 - [Issue tracker](https://github.com/mbo2olivier/enterprise-workflow/issues)
 - [Apache-2.0 license](https://github.com/mbo2olivier/enterprise-workflow/blob/main/LICENSE)
