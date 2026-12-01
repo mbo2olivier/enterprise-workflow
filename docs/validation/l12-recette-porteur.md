@@ -1,6 +1,6 @@
 # L12 — recette détaillée des tests lourds
 
-Statut : à exécuter par le porteur. Les tests ci-dessous ne sont pas annoncés comme acquis. Consigner résultats et plateforme dans [la preuve L12](../evidence/l12.md). Le script ne publie aucun package ; le feed de qualification est un répertoire local. Les commandes shell sont prévues pour macOS/Linux ou Git Bash sous Windows ; le script Python est multiplateforme.
+Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédure conservée pour les requalifications. Les tests ci-dessous ne sont pas annoncés comme acquis. Consigner résultats et plateforme dans [la preuve L12](../evidence/l12.md). Le script ne publie aucun package ; le feed de qualification est un répertoire local. Les commandes shell sont prévues pour macOS/Linux ou Git Bash sous Windows ; le script Python est multiplateforme.
 
 ## 1. Préparer et compiler
 

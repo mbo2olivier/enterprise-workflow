@@ -82,9 +82,9 @@ EF-05/09/11, L9b-1/5 : [sélecteur distant de candidats éligibles](l9b-spec.md)
 
 La [preuve du 25 octobre 2026](evidence/l9b.md) remplace le statut « non implémenté » des sections de cadrage précédentes pour EF-17 à EF-21, le state DTO et la dette UX des destinataires. Elle associe aux tests les contrats/migrations SQLite/Oracle, le parcours Chromium et les limites encore ouvertes. Le [guide](l9b-sdk.md) documente DTO, validation/migrations, médias, capacités, TAT et sauvegarde. Les critères non couverts ne sont pas déclarés acquis.
 
-## L12 — périmètre planifié, non implémenté
+## L12 — clos le 25 novembre 2026
 
-Le [plan L12](l12-cli-distributions-branding-plan.md), approuvé le 18 novembre 2026, complète les exigences d’outillage, d’extension et de présentation ; les rattachements PRD et ADR détaillés seront formalisés en L12-0. Aucun résultat de qualification n’est acquis.
+Le [plan L12](l12-cli-distributions-branding-plan.md), approuvé le 18 novembre 2026, complète les exigences d’outillage, d’extension et de présentation ; les rattachements sont formalisés dans la spécification L12 et l’ADR 0030. Le porteur confirme la réussite de la CI et la clôture du lot le 25 novembre 2026 ; voir la preuve L12.
 
 | Besoin accepté | Sous-lots | Preuve attendue |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Statut et limites de qualification : [preuve L11](evidence/l11.md). Le plan et l
 
 L12 : décisions formalisées dans l’[ADR 0030](adr/0030-distributions-cli-runtime-et-marque.md), [spécification](l12-spec.md), [guide SDK CLI](l12-cli-sdk.md), [preuve](evidence/l12.md) et [recette déléguée](validation/l12-recette-porteur.md). La compatibilité vise une plage du runtime complet ; un service absent échoue à sa résolution normale.
 
-## L13 implémenté localement / L14 planifié — décision du 24 novembre 2026
+## L13 clos le 25 novembre 2026 / L14 planifié
 
 | Besoin | Spécification et décision | Lots / validation attendue |
 | --- | --- | --- |
@@ -119,4 +119,4 @@ L12 : décisions formalisées dans l’[ADR 0030](adr/0030-distributions-cli-run
 
 L13 conserve le contrôle de rétention actuel ; seule la livraison de L14 change cette politique. Aucune preuve d’exécution n’est inférée de ces spécifications.
 
-L13 : API Extensions/Hosting, priorité de configuration et découverte sont implémentées. Résultats ciblés et limites dans la [preuve L13](evidence/l13.md) ; campagnes lourdes dans la [recette](validation/l13-recette-porteur.md). L14 reste non démarré.
+L13 : API Extensions/Hosting, priorité de configuration et découverte sont implémentées. Résultats ciblés et limites dans la [preuve L13](evidence/l13.md) ; recette conservée dans la [validation L13](validation/l13-recette-porteur.md). Le porteur confirme la clôture le 25 novembre 2026 ; L14 reste non démarré.

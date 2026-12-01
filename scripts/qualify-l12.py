@@ -116,7 +116,7 @@ def main():
         artifact = manifests[0].parent
         run([cli, 'verify', artifact])
         manifest = json.loads(manifests[0].read_text())
-        if manifest['runtime'] != {'id': 'Example.Workflow', 'versionRange': '[1.0.0-rc.1,2.0.0)'}:
+        if manifest['runtime'] != {'id': 'Example.Workflow', 'versionRange': f'[{distribution["version"]},2.0.0)'}:
             raise ValueError('Unexpected runtime compatibility declaration.')
         if any(path.name == '.env' or path.suffix in ('.db', '.sqlite') for path in artifact.rglob('*')):
             raise ValueError('A local configuration/database leaked into the artifact.')

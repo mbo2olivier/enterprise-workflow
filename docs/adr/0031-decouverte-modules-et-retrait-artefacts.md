@@ -1,6 +1,6 @@
 # ADR 0031 — découverte des modules et retrait des anciens artefacts
 
-Date : 24 novembre 2026. Statut : décisions produit acceptées par le porteur ; mécanismes détaillés L14 à compléter avant code. L13 est implémenté localement le 24 novembre 2026, qualification lourde en attente ; L14 reste non implémenté.
+Date : 24 novembre 2026. Statut : décisions produit acceptées par le porteur ; mécanismes détaillés L14 à compléter avant code. L13 est clos le 25 novembre 2026 sur confirmation du porteur et réussite de la CI ; L14 reste non implémenté.
 
 ## Contexte
 

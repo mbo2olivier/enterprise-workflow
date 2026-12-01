@@ -1,6 +1,6 @@
 # L13 — découverte des modules depuis un répertoire
 
-Date : 24 novembre 2026. Statut : implémentation locale le 24 novembre 2026 ; qualification lourde en attente du porteur. Voir [preuve](evidence/l13.md) et [recette](validation/l13-recette-porteur.md). Décision : [ADR 0031](adr/0031-decouverte-modules-et-retrait-artefacts.md). L14 traite séparément le retrait des anciens artefacts ; Studio est L15.
+Date : 24 novembre 2026. Statut : clos le 25 novembre 2026 sur confirmation du porteur et réussite de la CI. Voir [preuve](evidence/l13.md) et [recette](validation/l13-recette-porteur.md). Décision : [ADR 0031](adr/0031-decouverte-modules-et-retrait-artefacts.md). L14 traite séparément le retrait des anciens artefacts ; Studio est L15.
 
 ## Configuration et priorité
 

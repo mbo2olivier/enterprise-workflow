@@ -75,7 +75,7 @@ Voir l’[ADR 0024](../adr/0024-sdk-fluent-permissions-affectation.md) pour les 
 
 ## Évolutions spécifiées L13/L14 et Studio L15
 
-Décision du 24 novembre 2026 ; L13 est implémenté dans les sources, qualification lourde en attente ; L14 reste non implémenté. [L13](../l13-spec.md) découvre les manifestes sous une racine, avant de réutiliser le chargeur existant. `Modules:RootDirectory` configuré prend toute la priorité sur `Modules:Directories`, qui n’est utilisé qu’en l’absence de cette configuration. Une erreur de découverte ne réactive pas la liste. Le scan ne suit pas les liens et n’ajoute pas de chargement à chaud.
+Décision du 24 novembre 2026 ; L13 est clos le 25 novembre 2026 sur confirmation du porteur et réussite de la CI ; L14 reste non implémenté. [L13](../l13-spec.md) découvre les manifestes sous une racine, avant de réutiliser le chargeur existant. `Modules:RootDirectory` configuré prend toute la priorité sur `Modules:Directories`, qui n’est utilisé qu’en l’absence de cette configuration. Une erreur de découverte ne réactive pas la liste. Le scan ne suit pas les liens et n’ajoute pas de chargement à chaud.
 
 Le contrôle décrit plus haut pour L7b reste le comportement actuel et demeure inchangé dans L13. [L14](../l14-spec.md) le remplacera par une séparation entre exigences d’exécution et références historiques : les anciennes définitions ne suffiront plus à imposer le chargement de leurs modules, après préparation d’une lecture historique autonome et autorisée. L14 doit spécifier les migrations et politiques de visibilité sans ancien code avant son implémentation. Voir [ADR 0031](../adr/0031-decouverte-modules-et-retrait-artefacts.md).
 

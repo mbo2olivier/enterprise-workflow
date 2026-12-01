@@ -129,3 +129,5 @@ Les tests légers du builder CLI, des plages runtime, de la marque et des fronti
 [L14](l14-spec.md) doit qualifier les traitements durables encore exécutables même après fermeture des activations, les diagnostics de retrait, la préparation des historiques et leur consultation autorisée sans ancien code sur SQLite/Oracle et navigateur. Les deux lots exigent une recette lourde déléguée au porteur ; aucune campagne n’est lancée pour cette mise à jour documentaire.
 
 L13 est implémenté localement : résultats ciblés dans la [preuve L13](evidence/l13.md), étapes lourdes dans la [recette L13](validation/l13-recette-porteur.md). Aucune qualification navigateur/Oracle/matrice CI n’est inférée des tests locaux.
+
+Clôture du 25 novembre 2026 : le porteur confirme la réussite de la CI et demande la clôture de L12 et L13. Les sections et recettes précédentes restent des historiques/procédures de requalification ; les preuves L12/L13 portent le statut actuel. L14 reste non démarré.

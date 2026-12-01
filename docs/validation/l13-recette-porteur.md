@@ -1,6 +1,6 @@
 # L13 — recette des tests lourds délégués au porteur
 
-Date : 24 novembre 2026. Statut : à exécuter. Les tests légers acquis sont dans [la preuve L13](../evidence/l13.md). Les étapes ci-dessous ne sont pas présentées comme exécutées. Elles ne publient aucun package et n’autorisent pas une suppression d’artefacts de production. Utiliser uniquement les bases et répertoires jetables de cette recette.
+Date : 24 novembre 2026. Statut du lot : clos le 25 novembre 2026 sur confirmation du porteur ; procédure conservée pour les requalifications. Les tests légers acquis sont dans [la preuve L13](../evidence/l13.md). Les étapes ci-dessous ne sont pas présentées comme exécutées. Elles ne publient aucun package et n’autorisent pas une suppression d’artefacts de production. Utiliser uniquement les bases et répertoires jetables de cette recette.
 
 ## 1. Préparer et compiler
 

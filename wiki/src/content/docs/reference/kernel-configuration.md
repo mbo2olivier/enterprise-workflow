@@ -43,7 +43,7 @@ Migrate and bootstrap before starting a new installation. See [installation](../
 
 ## Module discovery (L13 source implementation)
 
-This addition is implemented in source and awaiting integrated qualification; it does not imply publication in an existing NuGet version. Set `Modules:RootDirectory` (environment: `Modules__RootDirectory`) to discover module manifests recursively at startup. Relative roots use the host content root. An artifact may be the root itself, or live under `module-id/release`.
+L13 was closed on 25 November 2026 following the project owner’s confirmation and successful CI; this does not imply publication in an existing NuGet version. Set `Modules:RootDirectory` (environment: `Modules__RootDirectory`) to discover module manifests recursively at startup. Relative roots use the host content root. An artifact may be the root itself, or live under `module-id/release`.
 
 When the root is configured, `Modules:Directories` is completely ignored, without merging or fallback on errors. Omit the root key to retain explicit loading; empty/null/missing-on-disk configured roots are errors. Keep deployment staging and archives outside the scanned tree. Links/junctions are not followed, and production changes require restart.
 

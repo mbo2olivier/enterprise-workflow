@@ -5,6 +5,8 @@ Statut au 28 octobre 2026 : **L10 clos sur confirmation du porteur**, implément
 Pour créer les comptes, configurer les droits et identifier les décisions attendues
 du porteur, suivre le [guide de première publication](l10-nuget-setup.md).
 
+Pour préparer une nouvelle version, suivre la **[recette complète de release](validation/release-recette.md)** : prévisualisation et application automatique des versions, lockfiles, notes, qualification locale et CI, commit/tag, publication, reprise et vérification publique/wiki. Les sections historiques ci-dessous décrivent l'outillage initial L10.
+
 ## Licence et catalogue
 
 À la demande du porteur de choisir une licence permissive permettant les forks
@@ -15,8 +17,8 @@ des contributeurs dans son périmètre. Redistribuer impose notamment de joindre
 licence, conserver les mentions applicables et signaler les fichiers modifiés.
 Elle ne garantit pas l’absence de risques et ne change pas les licences tierces.
 
-Le [catalogue candidat](../release/catalog.json) énumère les 18 bibliothèques,
-l’outil CLI et les templates (20 packages au total).
+Le [catalogue candidat](../release/catalog.json) est la référence de l'inventaire
+public (22 packages au 25 novembre 2026, après ajout des packages L12).
 Le Kernel est distribué en archive ; tests, fixtures et samples ne sont pas des
 packages publics. `1.0.0-rc.1` et les IDs actuels sont retenus avec les templates. Le propriétaire
 individuel et auteur public est `mukadi.sheba` (confirmé par le porteur). La
@@ -26,7 +28,14 @@ disponibilité des IDs et la configuration effective du compte restent à vérif
 
 ### Changer de version et vérifier avant commit/tag
 
-Pour passer, par exemple, de `1.0.0-rc.1` à `1.0.0`, modifier ensemble :
+Pour passer, par exemple, de `1.0.0-rc.1` à `1.0.0`, aligner les fichiers de release ensemble.
+
+Utiliser désormais le script ci-dessous, puis relire les notes et suivre la recette complète. La liste qui suit rappelle les alignements minimaux contrôlés ; elle ne couvre pas seule les exemples et le wiki.
+
+```bash
+python3 scripts/set-release-version.py 1.0.0 --dry-run
+python3 scripts/set-release-version.py 1.0.0 --write
+```
 
 1. `release/catalog.json` : champ `version`.
 2. `Directory.Build.props` : propriété `Version`.

@@ -1,6 +1,6 @@
 # L12 — spécification des distributions et de la CLI
 
-Statut : implémentation autorisée le 19 novembre 2026. Qualification lourde réservée au porteur. Décisions D12-1 à D12-5 : [arbitrages](l12-arbitrages.md).
+Statut : clos le 25 novembre 2026 sur confirmation du porteur et réussite de la CI. Voir [preuve de clôture](evidence/l12.md). Décisions D12-1 à D12-5 : [arbitrages](l12-arbitrages.md).
 
 ## CLI compilée
 
